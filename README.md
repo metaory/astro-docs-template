@@ -6,7 +6,17 @@
 
 ## Document site template
 
-This repo can be used as a GitHub template for document sites; it includes two patterns: `/docs` and `/documents`. See [TEMPLATE.md](TEMPLATE.md) to understand the two types and how to choose one.
+This repo can be used as a GitHub template for document sites. It includes two patterns; pick one or keep both.
+
+**`/docs`** — Documentation-style (product docs, guides, API docs): section nav, read time, tags, markdown/code. Key files: `src/pages/Docs.tsx`, `src/pages/DocDetail.tsx`.
+
+**`/documents`** — Document-library style (internal docs, reports, archives): category tabs, search, file metadata. Key files: `src/pages/Documents.tsx`, `src/pages/DocumentDetail.tsx`.
+
+**Steps to choose one:** Run locally (`npm i && npm run dev`) and open `/docs` and `/documents`. To keep only one: remove the other’s routes from `src/App.tsx`, delete its two page files, and remove nav/links. To keep both, replace the sample data in the four page files.
+
+**Use as template:** **Settings** → **General** → check **Template repository**. Then others can **Use this template**.
+
+**GitHub Pages:** **Settings** → **Pages** → Source: **GitHub Actions**. Pushes to `main` publish to `https://<user>.github.io/<repo>/`.
 
 ## How can I edit this code?
 
